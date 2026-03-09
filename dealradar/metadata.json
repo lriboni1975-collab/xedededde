@@ -1,0 +1,5 @@
+{
+  "name": "DealRadar",
+  "description": "Monitoraggio offerte Amazon in tempo reale con analisi storica dei prezzi.",
+  "requestFramePermissions": []
+}
